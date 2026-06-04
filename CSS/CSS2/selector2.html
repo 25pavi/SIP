@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /*MULTIPLE SELECTOR*/
+    h1,h2,p{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    /*COMBINED SELECTOR*/
+    .first{
+        color:darksalmon;
+
+    }
+     /*style in ol*/
+     .ordereditis{
+
+     }
+    #e{
+        list-style-type: lower-greek;
+        font-size: 1px;
+    }
+     #f{
+        list-style-type: lower-greek;
+        font-size: 1px;
+    }
+     #g{
+        list-style-type: lower-greek;
+        font-size: 1px;
+    }
+     #h{
+        list-style-type: lower-greek;
+        font-size: 1px;
+    }
+    /*nth child selector (no use of id*/
+    li:nth-child(2) {color:aquamarine;}
+    /*evendd selection*/
+    li:nth-child(even) {background-color: red;}
+    li:nth-child(odd) {background-color: blueviolet;}
+    /*first and last child*/
+    li:first child {color:blueviolet;}
+    li:first child {color:burlywood;}
+
+</style>
+<body>
+    <div>
+        <h1 class="first" >ADVANCED SELECTORES AFTER CSS COMBINATORS</h1>
+        <h2 class="second">1st paragragh</h2>
+        <p class="paragraph">2nd paragraph</p>
+    </div>
+    <h1>ordered list</h1>
+    <ol class ="ordereditis">
+        <li id ="e">nishtha</li>
+        <li id ="f">nishtha</li>
+        <li id ="g">nishtha</li>
+        <li id ="h">nishtha</li>
+    
+</body>
+</html>

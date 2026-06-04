@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*style in ul*/
+    .unordereditis{
+        font-size: 15px;
+    }
+    #a{
+        list-style-type: circle;
+    }
+     #b{
+        list-style-type: square;
+    }
+     #c{
+        list-style-type: disc;
+    }
+     #d{
+        list-style-type: georgian;
+    }
+        h1{
+            text-align :center;
+        }
+        div{
+            height: max-content;
+
+        }
+        button{
+            padding: 50px;
+           /* padding-left: 20px;
+            padding : 10px 200px 300px 400px;*/
+        }
+        /* .box {
+        border :1px solid black;
+        }*/
+        .submit1 {
+            margin: 20px;
+            border: 10px solid blue;
+            border-spacing: 59px;
+            border-radius: 20px;
+        }
+        /*CSS pseudo class (hover ,focus ,active ,first child*/
+        /*.submit1:hover {
+            background-color: chartreuse;
+        }*/
+        .submit1:focus {
+            border: 2px solid yellow;
+        }
+        .submit2 {
+            margin:30px;
+            margin-left: 186px;
+            margin: 20px 100px 400px 100px;
+            border: 15px dotted palevioletred;
+            border-radius: 20px;
+            box-shadow: 18px;
+        }
+        /*.submit2:active  {
+            background-color: chocolate;
+        }*/
+        .submit2:first-child {
+            color: crimson;
+        }
+        li:first-child {
+            color:cornflowerblue
+        }
+    </style>
+</head>
+<body>
+    <h1> BOX MODEL IN CSS</h1>
+    <div class ="box">
+        <button class ="submit1">submit1</button>
+        <button class ="submit2">submit2</button>
+    </div>
+    <h1>unordered list</h1>
+    <ul class="unordereditis">
+
+        <li id="a">pavani</li>
+        <li id="b">paani</li>
+        <li id="c">pavai</li>
+        <li id="d">pavan</li>
+    </ul>
+    
+</body>
+</html>
